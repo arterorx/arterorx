@@ -36,6 +36,7 @@ App source stays private. What is public here:
 
 ### Writing
 
+- [Opus 5.5 vs Fable 5.2 in 3D: one horror monster in Blender](https://teroxai.com/blog/opus-vs-fable-3d-blender/)
 - [How I made a Roblox game with AI in two days](https://teroxai.com/blog/roblox-game-with-ai/)
 - [No sleep timer on my Mac, so I built one](https://teroxai.com/blog/mac-sleep-timer/)
 - [App Store creative assets: sizes, review time and API upload (2026)](https://teroxai.com/blog/app-store-creative-assets-sizes-api/)
