@@ -1,6 +1,6 @@
 <a href="https://teroxai.com"><img src="teroxai-lockup.png" alt="TeroxAI" width="220"></a>
 
-**Armen Ter-Oganezov.** Indie developer in Germany. Ten apps and four games on the App Store, built solo with AI agents: I write the briefs, review every screen and ship. The agents write the code.
+**Armen Ter-Oganezov.** Indie developer in Germany. Eleven apps and four games on the App Store, built solo with AI agents: I write the briefs, review every screen and ship. The agents write the code.
 
 Site and blog: [teroxai.com](https://teroxai.com) · [LinkedIn](https://www.linkedin.com/in/armen-ter-oganezov/) · hello@teroxai.com
 
@@ -9,6 +9,7 @@ Site and blog: [teroxai.com](https://teroxai.com) · [LinkedIn](https://www.link
 | | | |
 |---|---|---|
 | <a href="https://teroxai.com/apps/camdial/"><img src="icons/camdial.png" width="48"></a> | **[CamDial](https://teroxai.com/apps/camdial/)** · Mac | USB webcam settings that survive a reconnect. Menu bar, presets, real units. |
+| <a href="https://teroxai.com/apps/mocapdial/"><img src="icons/mocapdial.png" width="48"></a> | **[MocapDial](https://teroxai.com/apps/mocapdial/)** · Mac | Motion capture from an ordinary video. BVH or FBX for Blender, fully offline. |
 | <a href="https://teroxai.com/apps/sawkit/"><img src="icons/sawkit.png" width="48"></a> | **[SawKit](https://teroxai.com/apps/sawkit/)** · Mac, iPhone, iPad | Cut list optimizer for plywood and board. Least waste, a cut order you can follow. |
 | <a href="https://teroxai.com/apps/sleep-timer/"><img src="icons/sleep-timer.png" width="48"></a> | **[Sleep Timer](https://teroxai.com/apps/sleep-timer/)** · Mac | Your Mac goes to sleep when you do. Menu bar, widget, bedtime schedule. |
 | <a href="https://teroxai.com/apps/fundkeep/"><img src="icons/fundkeep.png" width="48"></a> | **[Fundkeep](https://teroxai.com/apps/fundkeep/)** · Mac, iPhone, iPad | Envelope budgeting, bought once. No bank login, no server. |
